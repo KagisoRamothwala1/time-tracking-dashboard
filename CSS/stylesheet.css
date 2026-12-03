@@ -15,6 +15,7 @@
   --Orange-300: hsl(15, 100%, 70%);
   --Blue-100: hsl(244, 100%, 80%);
   --Blue-300: hsl(195, 74%, 62%);
+  --Blue-400: hsl(231, 52%, 19%);
   --Blue-800: hsl(244, 83%, 60%);
   --Blue-900: hsl(224, 46%, 9%);
   --Pink-400: hsl(348, 100%, 68%);
@@ -32,6 +33,20 @@
   /* Border Radius */
 
   --Br: 1.5rem;
+
+   /* Fonts */
+
+  --font-size: 62.5%;
+  --font-size-h1: clamp(2.4rem, 1.8366rem + 1.5023vw, 4rem);
+  --font-size-time-window: 1.8rem;
+  --font-size-acivity-name: 1.8rem;
+  --font-size-activity-results: clamp(3.2rem, 2.3549rem + 2.2535vw, 5.6rem);
+  --font-size-activity-window: 1.5rem;
+
+   /* Fonts */
+  --z-index-top: 10;
+  --z-index-middle: 5;
+  --z-index-bottom: 1;
 }
 
 
@@ -136,10 +151,17 @@ section.Activity-Tracker{
   font-size: var();
   font-weight: 300;
   color: white;
+  
 }
 
 .Activity-Tracker_Options{
-  
+  padding: 2.4rem 2rem 2.5rem 3.3rem;
+  display: flex;
+  justify-content: space-between; 
+  gap: 1rem;
+  background: var(--Blue-400);
+  color: white;
+  border-style: none;
 }
 
 
@@ -154,7 +176,7 @@ section.Activity-Tracker{
 /*------Tablet------*/
 @media (max-width: 440px) {
   section.Activity-Tracker{
-    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 2fr));
     grid-template-rows: 1fr 1fr;
     min-height: 51.8rem;
     gap: 3rem;
