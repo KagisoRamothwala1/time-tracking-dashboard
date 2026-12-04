@@ -148,7 +148,7 @@ section.Activity-Tracker{
 }
 
 .Activity-Tracker_Owner-name{
-  font-size: var();
+  font-size: var(--font-size-h1);
   font-weight: 300;
   color: white;
   
@@ -164,6 +164,81 @@ section.Activity-Tracker{
   border-style: none;
 }
 
+.Activity-Tracker_Option{
+  width: max-content;
+  font-size: var(--font-size-time-window);
+  color: var(--Blue-100);
+  transition: color 250ms;
+  cursor: pointer;
+  border-style: unset;
+  background-color: var(--Blue-400);
+}
+
+/*
+.Activity-Tracker_Option:hover,.Activity-Tracker_Option.active{
+  color: white;
+}
+*/
+.Activity-Tracker_Option:is(:hover, .active){
+  color: white;
+}
+
+.Acivity-Tracker_Activity{
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: 3.8rem 1fr;
+  grid-template-columns: 1fr;
+  overflow: hidden;
+  border-radius: var(--Br);
+}
+
+.Acivity-Tracker_Activity:is(.work){
+  background: var(--Orange-300);
+}
+
+.Acivity-Tracker_Activity:is(.play){
+  background: var(--Blue-300);
+}
+
+.Acivity-Tracker_Activity:is(.study){
+  background: var(--Pink-400);
+}
+
+.Acivity-Tracker_Activity:is(.excercise){
+  background: var(--Green-400);
+}
+
+.Acivity-Tracker_Activity:is(.social){
+  background: var(--Purple-700);
+}
+
+.Acivity-Tracker_Activity:is(.self-care){
+  background: var(--Yellow-300);
+}
+
+.Acivity_Bg{
+grid-row: 1/3;
+grid-column: 1/2;
+background: var(--Yellow-300);
+display: grid;
+place-items: start end;
+height: 70%;
+}
+
+.Acivity_Bg > img{
+transform: translate(-2rem, -1rem);
+position: relative;
+z-index: var(--z-index-bottom);
+}
+
+.Activity_Info{
+position: relative;
+z-index: var(--z-index-middle);
+grid-row: 2/3;
+grid-column: 1/2;
+
+}
 
 .footer{
 
@@ -176,7 +251,7 @@ section.Activity-Tracker{
 /*------Tablet------*/
 @media (max-width: 440px) {
   section.Activity-Tracker{
-    grid-template-columns: repeat(auto-fit, minmax(20rem, 2fr));
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
     grid-template-rows: 1fr 1fr;
     min-height: 51.8rem;
     gap: 3rem;
@@ -210,6 +285,17 @@ section.Activity-Tracker{
 
   }
 
+  .Activity-Tracker_Options{
+    flex-flow:column nowrap;
+    gap: 2.1rem;
+    padding: 2.6rem 3.2rem 3.2rem;
+
+  }
+
+  .Acivity-Tracker_Activity{
+     grid-template-rows: 4.8rem 1fr;
+  }
+ 
 }
 
 
