@@ -100,11 +100,9 @@
 
 body{
   width: 100%;
-  min-width: 100vh;
   background: var(--Blue-900);
   display: grid;
   place-items: center;
-  padding: 25.1rem 2.4rem;
 }
 
 section.Activity-Tracker{
@@ -119,8 +117,29 @@ section.Activity-Tracker{
 
 
 section.Acivity-Tracker_Header{
-
+  display: flex;
+  flex-direction: column;
 }
+
+.Acivity_Info-container{
+  border-radius: var(--Br);
+  background: var(--Blue-400);
+  margin-top: -59px;
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  padding-top: 19px;
+  padding-bottom: 29px;
+}
+
+.Acivity_img{
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  margin-right: 24px;
+  margin-top: 13px;
+}
+
 
 .Acivity-Tracker_Cards{
   width: 90%;
@@ -133,6 +152,18 @@ section.Acivity-Tracker_Header{
   margin: 0 auto;
 }
 
+.Activity_Img-text{
+
+}
+
+.Activity_hour-time{
+
+}
+
+.Acivity_Ellipsis{
+  height: 10%;
+}
+
 .Activity-Tracker_Owner{
   width: 85%;
   padding: 0.1rem 2.9rem;
@@ -143,6 +174,9 @@ section.Acivity-Tracker_Header{
   gap: 2rem;
   background: var(--Blue-800);
   border-radius: var(--Br) var(--Br) var(--Br) var(--Br);
+  height: 150px;
+  position: relative;
+  z-index: 2;
 }
 
 .Activity-Tracker_Image{
@@ -161,12 +195,14 @@ section.Acivity-Tracker_Header{
 .Activity-Tracker_Owner-For{
   font-size: 1.5rem;
   color: var(--Blue-100);
+  margin: 0px;
 }
 
 .Activity-Tracker_Owner-name{
   font-size: var(--font-size-h1);
   font-weight: 300;
   color: white;
+  margin: 0px;
   
 }
 
@@ -180,6 +216,7 @@ section.Acivity-Tracker_Header{
   border-style: none;
   border-radius: 0 0 var(--Br) var(--Br);
   margin-bottom: 2rem;
+  margin-top: -39px;
 }
 
 .Activity-Tracker_Option{
@@ -190,6 +227,8 @@ section.Acivity-Tracker_Header{
   cursor: pointer;
   border-style: unset;
   background-color: var(--Blue-400);
+  margin-top: -24px;
+  padding-top: 48px;
 }
 
 /*
@@ -209,18 +248,16 @@ section.Acivity-Tracker_Header{
   grid-template-columns: 1fr;
   overflow: hidden;
   border-radius: var(--Br);
-  background: var(--Blue-400);
 }
 
 
 .Acivity_Bg-work{
 grid-row: 1/3;
-grid-column: 1/2;
-background: var(--Yellow-300);
-display: grid;
-place-items: start end;
-height: 70%;
-background: var(--Orange-300);
+  grid-column: 1/2;
+  display: grid;
+  place-items: start end;
+  height: 70%;
+  background: var(--Orange-300);
 }
 
 .Acivity_Bg-play{
@@ -280,10 +317,82 @@ z-index: var(--z-index-middle);
 grid-row: 2/3;
 grid-column: 1/2;
 background: var(--Blue-400);
+transition: background 250ms, transform 250ms;
+height: 100%;
+padding: 2.8rem 2.4rem;
+display: flex;
+flex-flow: column nowrap;
+gap: 0.6rem;
+cursor: pointer;
+}
+
+.Acivity-Tracker_Activity:hover > .Activity_Info{
+  background: var(--Blue-800);
+
 }
 
 .Acivity_Header{
+  display: flex;
+  flex: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+
 }
+
+h3{
+  color: white;
+  font-weight: 300;
+  line-height: 0.6rem;
+  font-size: var(--font-size-time-window);
+}
+
+.Acivity_Previous-Timeframe{
+  display: flex;
+  color: var(--Blue-100);
+  justify-content: end;
+  margin-right: 25px;
+}
+
+.Acivity_Header{
+  color: white;
+  font-weight: 300;
+  line-height: 0.6rem;
+  font-size: var(--font-size-time-window);
+}
+
+.Time-window{
+  margin-bottom: 0px;
+  margin-top: 0px;
+}
+
+.Time{
+  margin-bottom: 0px;
+  margin-top: 0px;
+}
+
+
+p{
+  margin-bottom: 0px;
+  margin-top: 0px;
+}
+
+h2{
+  margin-bottom: 0px;
+  margin-top: 22px;
+  margin-left: 18px;
+  color: white;
+}
+
+h3 {
+  color: white;
+  font-weight: 100;
+  line-height: 0.6rem;
+  font-size: var(--font-size-time-window);
+  margin: 14px;
+}
+
+
 
 .footer{
 
@@ -314,6 +423,7 @@ background: var(--Blue-400);
     align-items: start;
     gap: 4.3rem;
     flex: 1.0 auto;
+    height: 158px;
   }
 
   .Activity-Tracker_Image{
@@ -349,7 +459,17 @@ background: var(--Blue-400);
     gap: 20px;
     margin: 0 auto;
     width: 90%;
+  }
 
+  .Activity_Info{
+    gap: 2.4rem;
+    padding: 2.9rem 3rem 3.2rem;
+  }
+
+  .Acivity_Timeframe{
+    flex-flow: column nowrap;
+    align-items: start;
+    gap: 0.8rem;
   }
 
 }
