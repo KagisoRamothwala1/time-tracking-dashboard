@@ -117,8 +117,14 @@ section.Activity-Tracker{
 
 
 section.Acivity-Tracker_Header{
-  display: flex;
+ display: flex;
   flex-direction: column;
+  width: 90%;
+  height: auto;
+  display: grid;
+  grid-auto-rows: max-content;
+  justify-items: center;
+  margin: 0px;
 }
 
 .Acivity_Info-container{
@@ -172,15 +178,13 @@ section.Acivity-Tracker_Header{
   width: 85%;
   padding: 0.1rem 2.9rem;
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   justify-content: flex-start;
   gap: 2rem;
   background: var(--Blue-800);
   border-radius: var(--Br) var(--Br) var(--Br) var(--Br);
-  height: 150px;
+  height: 151px;
   position: relative;
-  z-index: 2;
 }
 
 .Activity-Tracker_Image{
@@ -203,35 +207,40 @@ section.Acivity-Tracker_Header{
 }
 
 .Activity-Tracker_Owner-name{
-  font-size: var(--font-size-h1);
-  font-weight: 300;
+ font-weight: 300;
   color: white;
   margin: 0px;
+  font-size: 28px;
   
 }
 
 .Activity-Tracker_Options{
   padding: 2.4rem 2rem 2.5rem 3.3rem;
   display: flex;
-  justify-content: space-between; 
+  justify-content: space-between;
   gap: 1rem;
   background: var(--Blue-400);
   color: white;
   border-style: none;
   border-radius: 0 0 var(--Br) var(--Br);
-  margin-bottom: 2rem;
-  margin-top: -39px;
+  width: 87.5%;
+  height: auto;
+  margin: 0 auto;
+    margin-top: 0px;
+    margin-bottom: 0px;
+  margin-top: -27px;
+  margin-bottom: 20px;
 }
 
 .Activity-Tracker_Option{
   width: max-content;
-  font-size: var(--font-size-time-window);
+  font-size: 22px;
   color: var(--Blue-100);
   transition: color 250ms;
   cursor: pointer;
   border-style: unset;
   background-color: var(--Blue-400);
-  margin-top: -24px;
+  margin-top: -31px;
   padding-top: 48px;
 }
 
@@ -506,14 +515,219 @@ h3 {
 
 /*------DeskTop------*/
 @media (max-width: 1200px) {
+
+  .Acivity_Info-container {
+  border-radius: var(--Br);
+  background: var(--Blue-400);
+  margin-top: -62px;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  align-items: center;
+  padding-top: 18px;
+  padding-bottom: 41px;
+  row-gap: 15px;
+  width: 15rem;
+  }
+
   section.Activity-Tracker{
     max-width: 111rem;
   }
 
-  section.Activity-Tracker_Menu{
+    section.Activity-Tracker_Menu {
     background: var(--Blue-800);
-    border-radius: var(--Br);
     overflow: hidden;
-    width: 100%;
+    width: 66%;
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    border-radius: var(--Br) var(--Br) var(--Br) var(--Br);
   }
+
+  section.Acivity-Tracker_Header {
+    width: 108%;
+    height: auto;
+    display: grid;
+    grid-auto-rows: max-content;
+    justify-content: center;
+    margin-left: 39px;
+    align-items: center;
+    margin-top: 3.7rem;
+    position: relative;
+    border-radius: var(--Br) var(--Br) var(--Br) var(--Br);
+  }
+
+  .Acivity-Tracker_Cards {
+    height: auto;
+    display: grid;
+    justify-items: center;
+    grid-template-columns: repeat(3,1fr);
+    row-gap: 21px;
+    align-items: center;
+    margin-right: 70px;
+    width: fit-content;
+  }
+
+    .Acivity-Tracker {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+    align-items: center;
+    margin-top: 8rem;
+    }
+
+    .Acivity-Tracker_Activity {
+    width: fit-content;
+    height: 94%;
+    display: grid;
+    overflow: hidden;
+    border-radius: var(--Br);
+    padding-bottom: 5px;
+  }
+
+  .Activity-Tracker_Owner {
+  display: flex;
+  align-items: start;
+  gap: 2rem;
+  height: 19rem;
+  flex-direction: column;
+  justify-content: center;
+  padding-bottom: 4rem;
+  padding-left: 1.5rem;
+  }
+
+  h2 {
+  margin-bottom: 0px;
+  margin-top: 22px;
+  margin-left: 18px;
+  color: white;
+  font-family: Rubik-Regular;
+  font-size: medium;
+  }
+
+  .Acivity_Previous-Timeframe {
+  display: flex;
+  color: var(--Blue-100);
+  justify-content: start;
+  margin-left: 13px;
+  font-family: 'Roboto-Regular';
+  }
+
+  .Acivity_Previous-Timeframe {
+  display: flex;
+  color: var(--Blue-100);
+  justify-content: start;
+  margin-left: 13px;
+  font-family: 'Roboto-Regular';
+  }
+
+  .Acivity_img {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  margin-right: 24px;
+  margin-top: -50px;
+  }
+
+  .Activity-Tracker_Option {
+  width: fit-content;
+  font-size: 15px;
+  color: var(--Blue-100);
+  transition: color 250ms;
+  cursor: pointer;
+  border-style: unset;
+  background-color: var(--Blue-400);
+  }
+
+  .Activity-Tracker_Options {
+  display: flex;
+  background: var(--Blue-400);
+  color: white;
+  border-style: none;
+  border-radius: 0 0 var(--Br) var(--Br);
+  width: 85.9%;
+  height: 8rem;
+  margin-top: -26px;
+  margin-bottom: 58px;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  align-items: start;
+  padding-top: 2rem;
+  padding-left: 2rem;
+  padding-bottom: 0.9rem;
+}
+
+.Activity-Tracker_Owner {
+    width: 80%;
+    display: flex;
+    align-items: start;
+    gap: 2rem;
+    background: var(--Blue-800);
+    border-radius: var(--Br) var(--Br) var(--Br) var(--Br);
+    height: 18.8rem;
+    position: relative;
+    flex-direction: column;
+    justify-content: center;
+    padding-bottom: 4rem;
+}
+
+.Activity-Tracker_Image {
+  width: 4.4rem;
+  border: 0.3rem solid white;
+  border-radius: 50%;
+}
+
+.Activity-Tracker_Owner-Container {
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 0.4rem;
+}
+
+.Activity-Tracker_Owner-For {
+  font-size: 1rem;
+  color: var(--Blue-100);
+  margin: 0px;
+}
+
+.Activity-Tracker_Owner-name {
+  font-weight: 100;
+  color: white;
+  margin: 0px;
+  font-size: 2.7rem;
+  font-family: Rubik-Regular;
+}
+
+
+  .Activity-Tracker_Options {
+    display: flex;
+    background: var(--Blue-400);
+    color: white;
+    border-style: none;
+    border-radius: 0 0 var(--Br) var(--Br);
+    width: 49.5%;
+    height: 11rem;
+    margin-top: -65px;
+    margin-bottom: 60px;
+    flex-direction: column;
+    gap: 0px;
+    justify-content: center;
+    align-items: start;
+    padding-top: 2rem;
+    padding-left: 2rem;
+    padding-bottom: 0.9rem;
+  }
+
+  .Activity-Tracker_Option {
+    width: fit-content;
+    font-size: 15px;
+    color: var(--Blue-100);
+    transition: color 250ms;
+    cursor: pointer;
+    border-style: unset;
+    background-color: var(--Blue-400);
+    margin: 0px;
+    padding-top: 26px;
+  }
+  
+
 }
