@@ -510,6 +510,17 @@ h3 {
     font-size: large;
   }
 
+  .Acivity-Tracker_Cards {
+    height: auto;
+    display: grid;
+    justify-items: center;
+    grid-template-columns: repeat(2,1fr);
+    row-gap: 21px;
+    align-items: center;
+    margin-right: 70px;
+    width: fit-content;
+  }
+
 }
 
 
@@ -549,7 +560,7 @@ h3 {
     display: grid;
     grid-auto-rows: max-content;
     justify-content: center;
-    margin-left: 39px;
+    margin-left: 24px;
     align-items: center;
     margin-top: 3.7rem;
     position: relative;
