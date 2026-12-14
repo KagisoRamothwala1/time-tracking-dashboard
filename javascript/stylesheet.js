@@ -1,15 +1,6 @@
 let data = [   
-{  
-},
-{  
-},
-{  
-},
-{  
-},
-{  
-},
-{
+
+  {
     "title": "Work",
     "timeframes": {
       "daily": {
@@ -113,19 +104,18 @@ let data = [
   }
 ]
 
-const button = document.querySelectorAll('.Activity-Tracker_Options')
+const button = document.querySelectorAll('.Activity-Tracker_Option')
 
-const activateClickedButton = (button) => {
-    button.forEach(button => {
-        button.classList.remove('active')
+const activateClickedButton = (clickedButton) => {
+    button.forEach(btn => {
+        btn.classList.remove('active')
     })
-    button.classList.add('active')
+    clickedButton.classList.add('active')
 }
 
 const classActivities =() => {
   //clear all activities from html 
-
-  const activities = document.querySelectorAll('Acivity-Tracker_Activity')
+  const activities = document.querySelectorAll('Activity-Tracker_Activity')
   activities.forEach(activity => {
     activity.remove()
   })
@@ -133,8 +123,8 @@ const classActivities =() => {
 
 const renderCards = (clickedOption) => {
   classActivities()
-
-  const activityTracker = document.querySelector('section .Activity-Tracker')
+  const activityTracker = document.querySelector('section.Activity-Tracker')
+  var smaller = clickedOption.trim().toLowerCase();
 
   const calcTimeframe = (option) => {
     if (option === 'daily') {
@@ -149,11 +139,14 @@ const renderCards = (clickedOption) => {
     data.forEach(Activity => {
       const name = Activity.title
       const activityClass = name.toLowerCase().replace(' ', '-')
-      const timeframeData = Activity.timeframes[clickedOption]
-      const previousTimeframe = calcTimeframe(clickedOption)
-      const section = document.querySelector('section')
+      const timeframeData = Activity.timeframes[smaller]
+      const previousTimeframe = calcTimeframe(smaller)
+      //here is the change
+      const section = document.createElement('section')
+      // const section = document.querySelector('section.Activity-Tracker')
       section.classList.add('Activity-Tracker_Cards', activityClass)
-      const stringTOInject = `
+      
+      section.innerHTML = `
       <div class="Acivity_Bg-work">
         <img src="./images/icon/icon-${activityClass}.svg" alt="${name}Icon">
       </div>
@@ -182,16 +175,16 @@ const renderCards = (clickedOption) => {
       </div>
         </div>`
 
-      section.innerHTML = stringTOInject
-      activityTtracker.appendChild(section)
+      // section.innerHTML = stringTOInject
+      activityTracker.appendChild(section)
 });
 
 };
 
-button.forEach(button => {
-  button.addEventListener('click', () => {
-    activateClickedButton(button)
-    const clickedOption = button.dataset.option
+button.forEach(btn => {
+  btn.addEventListener('click', () => {
+    activateClickedButton(btn)
+    const clickedOption = btn.dataset.option
     renderCards(clickedOption)
   })
 })
