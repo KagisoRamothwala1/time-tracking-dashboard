@@ -554,11 +554,14 @@ h3 {
     section.Activity-Tracker_Menu {
     background: var(--Blue-800);
     overflow: hidden;
-    width: 66%;
+    width: 41.5%;
     display: flex;
     flex-direction: row;
     position: relative;
     border-radius: var(--Br) var(--Br) var(--Br) var(--Br);
+    height: 100%;
+    justify-content: center;
+    align-items: center;
   }
 
   section.Activity-Tracker {
@@ -603,14 +606,14 @@ h3 {
   }
 
   .Activity-Tracker_Owner {
-  display: flex;
-  align-items: start;
-  gap: 2rem;
-  height: 19rem;
-  flex-direction: column;
-  justify-content: center;
-  padding-bottom: 4rem;
-  padding-left: 1.5rem;
+    display: flex;
+    align-items: start;
+    gap: 2rem;
+    height: 21.5rem;
+    flex-direction: column;
+    justify-content: center;
+
+
   }
 
   h2 {
@@ -657,37 +660,23 @@ h3 {
   }
 
   .Activity-Tracker_Options {
-  display: flex;
-  background: var(--Blue-400);
-  color: white;
-  border-style: none;
-  border-radius: 0 0 var(--Br) var(--Br);
-  width: 85.9%;
-  height: 8rem;
-  margin-top: -26px;
-  margin-bottom: 58px;
-  flex-direction: column;
-  gap: 20px;
-  justify-content: center;
-  align-items: start;
-  padding-top: 2rem;
-  padding-left: 2rem;
-  padding-bottom: 0.9rem;
+    display: flex;
+    background: var(--Blue-400);
+    color: white;
+    border-style: none;
+    border-radius: 0 0 var(--Br) var(--Br);
+    width: 48.9%;
+    height: 92%;
+    margin-top: -30px;
+    flex-direction: column;
+    gap: 1px;
+    justify-content: center;
+    align-items: start;
+    padding-top: 1rem;
+    padding-left: 2rem;
+    padding-bottom: 27px;
 }
 
-.Activity-Tracker_Owner {
-    width: 80%;
-    display: flex;
-    align-items: start;
-    gap: 2rem;
-    background: var(--Blue-800);
-    border-radius: var(--Br) var(--Br) var(--Br) var(--Br);
-    height: 18.8rem;
-    position: relative;
-    flex-direction: column;
-    justify-content: center;
-    padding-bottom: 4rem;
-}
 
 .Activity-Tracker_Image {
   width: 4.4rem;
@@ -715,27 +704,7 @@ h3 {
   font-family: Rubik-Regular;
 }
 
-
-  .Activity-Tracker_Options {
-    display: flex;
-    background: var(--Blue-400);
-    color: white;
-    border-style: none;
-    border-radius: 0 0 var(--Br) var(--Br);
-    width: 49.5%;
-    height: 11rem;
-    margin-top: -65px;
-    margin-bottom: 60px;
-    flex-direction: column;
-    gap: 0px;
-    justify-content: center;
-    align-items: start;
-    padding-top: 2rem;
-    padding-left: 2rem;
-    padding-bottom: 0.9rem;
-  }
-
-  .Activity-Tracker_Option {
+.Activity-Tracker_Option {
     width: fit-content;
     font-size: 15px;
     color: var(--Blue-100);
@@ -745,7 +714,15 @@ h3 {
     background-color: var(--Blue-400);
     margin: 0px;
     padding-top: 26px;
-  }
-  
+}
+
+section.Activity-Tracker_Header {
+  width: 90%;
+  height: auto;
+  display: grid;
+  grid-auto-rows: max-content;
+  justify-items: right;
+  margin: 0px;
+}
 
 }

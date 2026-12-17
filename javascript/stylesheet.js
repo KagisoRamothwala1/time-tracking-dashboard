@@ -115,7 +115,7 @@ const activateClickedButton = (clickedButton) => {
 
 const classActivities =() => {
   //clear all activities from html 
-  const activities = document.querySelectorAll('Activity-Tracker_Activity')
+  const activities = document.querySelectorAll('.Activity-Tracker_Activity')
   activities.forEach(activity => {
     activity.remove()
   })
@@ -123,7 +123,7 @@ const classActivities =() => {
 
 const renderCards = (clickedOption) => {
   classActivities()
-  const activityTracker = document.querySelector('section.Activity-Tracker')
+  const activityTracker = document.querySelector('div.Activity-Tracker_Cards')
   var smaller = clickedOption.trim().toLowerCase();
 
   const calcTimeframe = (option) => {
@@ -143,10 +143,11 @@ const renderCards = (clickedOption) => {
       const previousTimeframe = calcTimeframe(smaller)
       //here is the change
       const section = document.createElement('section')
-      // const section = document.querySelector('section.Activity-Tracker')
-      section.classList.add('Activity-Tracker_Cards', activityClass)
+      //const section = document.querySelector('section.Activity-Tracker')    WE STOPPED HERE FOR STRUCTURING THAT WAS OUT OF PLACE
+      section.classList.add('.Activity-Tracker_Cards', activityClass)
       
       section.innerHTML = `
+      <section class="Activity-Tracker_Activity">
       <div class="Acivity_Bg-work">
         <img src="./images/icon/icon-${activityClass}.svg" alt="${name}Icon">
       </div>
@@ -173,7 +174,8 @@ const renderCards = (clickedOption) => {
         <p> - </p>
         <p class="Time">${timeframeData.previous}hrs</p>
       </div>
-        </div>`
+        </div>
+          </section>`
 
       // section.innerHTML = stringTOInject
       activityTracker.appendChild(section)
