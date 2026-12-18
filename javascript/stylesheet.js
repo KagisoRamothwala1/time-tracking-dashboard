@@ -115,8 +115,9 @@ const activateClickedButton = (clickedButton) => {
 
 const classActivities =() => {
   //clear all activities from html 
-  const activities = document.querySelectorAll('.Activity-Tracker_Activity')
+  const activities = document.querySelectorAll('section.Activity-Tracker_Activity')
   activities.forEach(activity => {
+    console.log(activity)
     activity.remove()
   })
 }
@@ -144,11 +145,10 @@ const renderCards = (clickedOption) => {
       //here is the change
       const section = document.createElement('section')
       //const section = document.querySelector('section.Activity-Tracker')    WE STOPPED HERE FOR STRUCTURING THAT WAS OUT OF PLACE
-      section.classList.add('.Activity-Tracker_Cards', activityClass)
+      section.classList.add('Activity-Tracker_Activity')
       
       section.innerHTML = `
-      <section class="Activity-Tracker_Activity">
-      <div class="Acivity_Bg-work">
+      <div class="Acivity_Bg-${activityClass}">
         <img src="./images/icon/icon-${activityClass}.svg" alt="${name}Icon">
       </div>
        
@@ -174,8 +174,7 @@ const renderCards = (clickedOption) => {
         <p> - </p>
         <p class="Time">${timeframeData.previous}hrs</p>
       </div>
-        </div>
-          </section>`
+        </div>`
 
       // section.innerHTML = stringTOInject
       activityTracker.appendChild(section)
