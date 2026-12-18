@@ -264,6 +264,7 @@ font-weight: 100;
   color: white;
 }
 
+
 .Activity-Tracker_Activity{
   width: 100%;
   height: 100%;
@@ -272,8 +273,15 @@ font-weight: 100;
   grid-template-columns: 1fr;
   overflow: hidden;
   border-radius: var(--Br);
+  transition: all 0.3s ease;
 }
 
+.Activity-Tracker_Activity:hover,.Activity_Info{
+ filter: brightness(1.4);
+  cursor: pointer;
+  transform: translateY(-5px);
+
+}
 
 .Acivity_Bg-work{
 grid-row: 1/3;
@@ -351,10 +359,6 @@ gap: 0.6rem;
 cursor: pointer;
 }
 
-.Activity-Tracker_Activity:hover > .Activity_Info{
-  background: var(--Blue-800);
-
-}
 
 .Acivity_Header{
   display: flex;
@@ -423,8 +427,8 @@ h3 {
 
 
 
-.footer{
-
+.attribution{
+  color:white;
 }
 
 
@@ -581,6 +585,7 @@ h3 {
     align-items: center;
     border-radius: var(--Br) var(--Br) var(--Br) var(--Br);
     gap: 0px;
+    padding-bottom: 10px;
 
   }
 
@@ -589,7 +594,7 @@ h3 {
     display: grid;
     justify-items: center;
     grid-template-columns: repeat(3,1fr);
-    row-gap: 21px;
+    row-gap: 11px;
     align-items: center;
     margin-right: 70px;
     width: fit-content;
@@ -606,7 +611,7 @@ h3 {
 
     .Activity-Tracker_Activity {
     width: fit-content;
-    height: 94%;
+    height: 97%;
     display: grid;
     overflow: hidden;
     border-radius: var(--Br);
